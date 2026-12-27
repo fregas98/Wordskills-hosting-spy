@@ -1,3 +1,7 @@
 pengujian user group,uid,user
 
 <img width="855" height="280" alt="Screenshot 2026-12-27 203313" src="https://github.com/user-attachments/assets/d79ed9fb-ba97-446d-978e-27e77ad4b0d3" />
+
+pengujian client test ssh login, serta deteksi banner 
+
+<img width="1346" height="875" alt="image" src="https://github.com/user-attachments/assets/93aea5fa-573b-4468-bab9-33056881fbe0" />
