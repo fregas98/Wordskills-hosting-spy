@@ -9,3 +9,7 @@ pengujian resolv domain > client1.satriamart.test
 options pemilik data bind9 (srv1)
 
 <img width="552" height="262" alt="image" src="https://github.com/user-attachments/assets/d2cf6b46-612b-487d-a261-cab7631f2c0a" />
+
+options (gw1) tidak punya data, pakai state forwarders 
+
+<img width="890" height="320" alt="image" src="https://github.com/user-attachments/assets/d0d61cf9-e8ab-4e79-8490-dd0617d679b0" />
