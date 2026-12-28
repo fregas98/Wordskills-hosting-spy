@@ -9,3 +9,7 @@ pengujian client test ssh login, serta deteksi banner
 verifikasi pengechekan hasil A1.5, pembuatan user001 - user100 dengan script
 
 <img width="798" height="258" alt="image" src="https://github.com/user-attachments/assets/1e7ff094-5593-42ba-a943-004a302dc31a" />
+
+create user001 - user100 metode (bulk user creation)
+
+<img width="1011" height="362" alt="image" src="https://github.com/user-attachments/assets/7aa35bc0-f277-48c6-bac1-52910ff9afc2" />
