@@ -5,3 +5,7 @@ pengujian user group,uid,user
 pengujian client test ssh login, serta deteksi banner 
 
 <img width="1346" height="875" alt="image" src="https://github.com/user-attachments/assets/93aea5fa-573b-4468-bab9-33056881fbe0" />
+
+verifikasi pengechekan hasil A1.5, pembuatan user001 - user100 dengan script
+
+<img width="798" height="258" alt="image" src="https://github.com/user-attachments/assets/1e7ff094-5593-42ba-a943-004a302dc31a" />
